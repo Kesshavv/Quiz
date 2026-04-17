@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="https://github.com/Kesshavv" target="_blank" class="github-btn">GitHub</a>
+
+<div class="toggle">
+    <button onclick="toggleTheme()">Toggle</button>
+</div>
+
+<button class="add-btn" onclick="openModal()">+ Add Question</button>
+
+<div class="quiz-box">
+    <h1>Quiz App</h1>
+    <p id="question"></p>
+    <div id="options"></div>
+    <p id="result"></p>
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">×</span>
+        <h3>Add Question</h3>
+
+        <input id="newQ" placeholder="Question">
+        <input id="opt1" placeholder="Option 1">
+        <input id="opt2" placeholder="Option 2">
+        <input id="opt3" placeholder="Option 3">
+        <input id="opt4" placeholder="Option 4">
+        <input id="ans" placeholder="Correct (1-4)">
+        <button onclick="addQuestion()">Add</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
